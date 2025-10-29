@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdf
+env/
+.venv/
+.devcontainer/
+pytest_cache/
+app/plots/
