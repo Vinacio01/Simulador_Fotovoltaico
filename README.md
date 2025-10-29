@@ -61,6 +61,5 @@ streamlit run app/ui_streamlit.py
 
 ## Imagens do Projeto
 
-![Imagem 1](imagens/1.jpg)
-![Imagem 2](imagens/2.jpg)
-
+![Imagem 1](https://i.imgur.com/2ud9cjh.jpeg)
+![Imagem 2](https://i.imgur.com/oq8jnpT.jpeg)
