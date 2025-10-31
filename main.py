@@ -48,7 +48,7 @@ def main():
     
     print("=== Simulador de Sistema Solar Fotovoltaico ===\n")
 
-    o
+    
     lat = float(input("Latitude do local (ex: -23.55): "))
     lon = float(input("Longitude do local (ex: -46.63): "))
     demanda = float(input("Consumo médio mensal (kWh): "))
